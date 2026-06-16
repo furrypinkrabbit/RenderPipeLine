@@ -1,0 +1,13 @@
+.vs/
+.idea/
+bin/
+obj/
+packages/
+*.user
+*.suo
+*.cache
+*.pdb
+*.exe
+*.dll
+nuget.exe
+
